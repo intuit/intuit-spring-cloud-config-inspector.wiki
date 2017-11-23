@@ -2,9 +2,10 @@
 
 The Spring Cloud Config Inspector helps Spring Cloud Config server inspect the configuration server properties based on the combination of `application Name`, `label` and `profiles`. This project was developed by Intuit based on internal customer feedback about the Spring Cloud Config Server use.
 
-* Limitations
- * Still doesn't offer the view to Static Content.
- * Still doesn't offer dynamic setup of other Backends supported by Spring Cloud Config.
+# Limitations
+
+* Still doesn't offer the view to Static Content.
+* Still doesn't offer dynamic setup of other Backends supported by Spring Cloud Config.
 
 # Requirement
 
@@ -27,6 +28,7 @@ Users can use the Spring Cloud Config inspector to quickly debug and understand 
 * Allows users to share Inspection URL for sharing with users. Open the following URL http://localhost:3232/?profiles=production&label=master&url=http://config-server:8888&appName=foo
 * Shows the current value of a given property name.
 * Shows the resolution stack of the files loaded by the Config server for a given property name.
+* Allows users to view only filtered existing keys.
 * Shows the SHA commit ID in the UI reported by the Config server.
 
 > NOTE: The Config URL is specified as `config-server` because it is running in a Docker Container. The calls can be made to any Config Server through a local proxy server. See the README file in the repo for details.
